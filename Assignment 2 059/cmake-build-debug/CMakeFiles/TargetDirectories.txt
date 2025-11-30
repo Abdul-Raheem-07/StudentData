@@ -1,0 +1,3 @@
+D:/studies umt/2nd Semester/Assignment 2/cmake-build-debug/CMakeFiles/Assignment_2.dir
+D:/studies umt/2nd Semester/Assignment 2/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/studies umt/2nd Semester/Assignment 2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
